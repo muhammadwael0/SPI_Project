@@ -1,0 +1,17 @@
+shared_pkg.sv
+SPI_Slave_if.sv
+SPI_slave.sv
+SPI_Slave_SVA.sv
+SPI_Slave_GoldModel.sv
+SPI_Slave_config_pkg.sv
+SPI_Slave_seq_item_pkg.sv
+SPI_Slave_sequence_pkg.sv
+SPI_Slave_sequencer_pkg.sv
+SPI_Slave_drv_pkg.sv
+SPI_Slave_monitor_pkg.sv
+SPI_Slave_Agent_pkg.sv
+SPI_Slave_Coverage_pkg.sv
+SPI_Slave_scoreboard_pkg.sv
+SPI_Slave_env_pkg.sv
+SPI_Slave_test_pkg.sv
+top.sv
