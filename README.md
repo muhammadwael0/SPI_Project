@@ -101,6 +101,69 @@ Digital IC Design Diploma – Final Project
 
 ## 🧾 Design Report
 
-[SPI Report](Design/SPI_Report.pdf)
+[SPI Design Report](Design/SPI_Report.pdf)
+
+---
+
+# SPI Slave Verification Environment (UVM-Based)
+
+## 🧩 Overview
+This project implements a **UVM-based verification environment** for a complete SPI subsystem consisting of:
+- **SPI Slave**
+- **SP-RAM**
+- **SPI Wrapper**
+
+The verification flow follows **industry-standard UVM methodology**, ensuring modularity, reusability, and full functional coverage.  
+All verification stages — from planning to coverage analysis — were completed using **QuestaSim**.
+
+---
+
+## ⚙️ DUT Components
+| Module | Description |
+|---------|-------------|
+| **SPI Slave** | Handles SPI protocol decoding, data shifting, and synchronization. |
+| **SP-RAM** | Single-port RAM with configurable depth and width. |
+| **SPI Wrapper** | Integrates the SPI Slave and RAM into a unified top-level interface. |
+
+---
+
+## 🔸 Key Features
+- **Constrained-Random Stimulus Generation** using UVM sequences and configuration knobs.
+- **Reference Models** for both SPI Slave and SP-RAM.
+- **Assertions** for protocol and timing checks.
+- **Functional Coverage** (covergroups for commands, data paths, and FSM transitions).
+- **Code Coverage** analysis via QuestaSim.
+- **Passive Environment Reuse** for the integrated SPI Wrapper test.
+- **Automated do run file** for auto run the uvm testbench
+
+---
+
+## 📋 Verification Plan
+The verification plan defines:
+- Functional features to be verified.
+- Constrained-random test scenarios.
+- Coverage goals.
+- Pass/fail criteria.
+
+Verification metrics achieved:
+| Metric | Goal | Achieved |
+|---------|------|-----------|
+| Functional Coverage | 100% | ✅ 100% |
+| Code Coverage | ≥ 90% | ✅ 100% |
+| Assertion Pass Rate | 100% | ✅ 100% |
+
+---
+
+## 🧰 Tools and Flow
+
+| Step | Tool | Description |
+|------|------|--------------|
+| Simulation | **QuestaSim** | Run all testcases and collect coverage. |
+
+---
+
+## 🧾 Verification Report
+
+[SPI Verification Report](Verification/SPI_Verification.pdf)
 
 ---
